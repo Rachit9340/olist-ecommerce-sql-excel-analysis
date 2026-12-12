@@ -18,7 +18,7 @@ Real data: *Brazilian E-Commerce Public Dataset by Olist* (Kaggle, CC BY-NC-SA 4
 | `make_dashboard_image.py` | script that renders the summary image from the query results |
 
 ## Method
-1. **Validate (SQL):** checks found 775 orders with no items, 610 products with no category, 8 delivered orders with no delivery date and 555 orders with multiple reviews. These were handled in the model (see the model rules below).
+1. **Validate (SQL):** checks found 775 orders with no items, 610 products with no category, 8 delivered orders with no delivery date and 555 orders with multiple reviews. These were handled in the model .
 2. **Model:** views `v_orders` and `v_items` keep delivered orders in the analysis window, average multiple reviews per order, and translate category names to English.
 3. **Analyse:** CTEs, window functions (LAG, ROW_NUMBER, NTILE), Pareto, delivery-vs-review analysis and customer segmentation.
 4. **Report:** Excel formulas reproduce the SQL totals exactly (96,203 orders, BRL 13.18M), and a summary image presents the key results.
